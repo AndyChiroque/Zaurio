@@ -1,0 +1,93 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+Thumbs.db
+Desktop.ini
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# Visual Studio Code related
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+/build/
+/coverage/
+
+# Android related
+**/android/.gradle/
+**/android/**/generated/
+**/android/**/local.properties
+**/android/gen/
+**/android/bin/
+**/android/app/build/
+**/android/build/
+*.apk
+*.aab
+*.apks
+*.keystore
+*.jks
+*.p12
+*.pem
+/android/key.properties
+/android/local.properties
+
+# iOS/macOS related
+**/ios/.symlinks/
+**/ios/Pods/
+**/ios/DerivedData/
+**/ios/Flutter/Generated.xcconfig
+**/ios/Flutter/flutter_export_environment.sh
+**/ios/Flutter/ephemeral/
+**/macos/Pods/
+**/macos/Flutter/ephemeral/
+*.moved-aside
+*.xcworkspace
+!**/ios/Runner.xcworkspace/
+!**/ios/Runner.xcworkspace/**
+!**/macos/Runner.xcworkspace/
+!**/macos/Runner.xcworkspace/**
+
+# Windows/Linux related
+**/windows/flutter/ephemeral/
+**/linux/flutter/ephemeral/
+*.exe
+*.dll
+*.so
+
+# Sensitive files (Environment variables)
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Firebase local app configuration
+android/app/google-services.json
+ios/Runner/GoogleService-Info.plist
+macos/Runner/GoogleService-Info.plist
+lib/firebase_options.dart
